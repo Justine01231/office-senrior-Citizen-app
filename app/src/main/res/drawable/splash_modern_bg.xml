@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Modern Splash Screen Background -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    
+    <!-- Background Gradient -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="135"
+                android:startColor="@color/primary"
+                android:centerColor="@color/primary_dark"
+                android:endColor="@color/primary"
+                android:type="linear" />
+        </shape>
+    </item>
+    
+    <!-- Logo Container -->
+    <item android:gravity="center"
+          android:width="80dp"
+          android:height="80dp">
+        <shape android:shape="oval">
+            <solid android:color="@color/surface" />
+        </shape>
+    </item>
+    
+    <!-- Logo Icon -->
+    <item android:gravity="center"
+          android:width="48dp"
+          android:height="48dp"
+          android:drawable="@drawable/ic_seniors_logo" />
+    
+</layer-list>

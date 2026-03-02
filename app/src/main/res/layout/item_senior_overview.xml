@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="4dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="2dp"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?android:attr/selectableItemBackground">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp">
+
+        <!-- Profile Avatar with Initials -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cv_avatar"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            app:cardCornerRadius="25dp"
+            app:cardElevation="0dp"
+            android:layout_marginEnd="12dp"
+            android:layout_gravity="center_vertical"
+            app:cardBackgroundColor="@color/success">
+
+            <TextView
+                android:id="@+id/tv_initials"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="JE"
+                android:textColor="@android:color/white"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_gravity="center"
+                tools:text="JE" />
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Senior Info -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_gravity="center_vertical">
+
+            <!-- Name -->
+            <TextView
+                android:id="@+id/tv_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Eleanor Rodriguez"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_primary"
+                android:layout_marginBottom="4dp"
+                tools:text="Eleanor Rodriguez" />
+
+            <!-- Age -->
+            <TextView
+                android:id="@+id/tv_age"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="72 years old"
+                android:textSize="14sp"
+                android:textColor="@color/text_secondary"
+                tools:text="72 years old" />
+
+        </LinearLayout>
+
+        <!-- Status and Counts -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="end"
+            android:layout_gravity="center_vertical">
+
+            <!-- Status Badge -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="0dp"
+                app:cardBackgroundColor="@color/success_light"
+                android:layout_gravity="end"
+                android:layout_marginBottom="8dp">
+
+                <TextView
+                    android:id="@+id/tv_status"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Active"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/success"
+                    android:paddingHorizontal="8dp"
+                    android:paddingVertical="4dp"
+                    tools:text="Active" />
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Programs Count -->
+            <TextView
+                android:id="@+id/tv_programs_count"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="3 Programs"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="@color/primary"
+                android:layout_gravity="end"
+                android:layout_marginBottom="2dp"
+                tools:text="3 Programs" />
+
+            <!-- Benefits Count -->
+            <TextView
+                android:id="@+id/tv_benefits_count"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="4 Benefits"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="@color/warning"
+                android:layout_gravity="end"
+                tools:text="4 Benefits" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

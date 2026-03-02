@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Small screens (320dp width) - Older/smaller phones -->
+    
+    <!-- Typography - Smaller text for small screens -->
+    <dimen name="text_display">28sp</dimen>
+    <dimen name="text_h1">22sp</dimen>
+    <dimen name="text_h2">18sp</dimen>
+    <dimen name="text_h3">16sp</dimen>
+    <dimen name="text_body_lg">14sp</dimen>
+    <dimen name="text_body">13sp</dimen>
+    <dimen name="text_body_sm">12sp</dimen>
+    <dimen name="text_caption">11sp</dimen>
+    
+    <!-- Spacing - Tighter spacing for small screens -->
+    <dimen name="spacing_md">12dp</dimen>
+    <dimen name="spacing_lg">18dp</dimen>
+    <dimen name="spacing_xl">24dp</dimen>
+    <dimen name="spacing_2xl">36dp</dimen>
+    
+    <!-- Card padding - Smaller for compact layout -->
+    <dimen name="card_padding">12dp</dimen>
+    <dimen name="card_margin_horizontal">12dp</dimen>
+    
+    <!-- Button height - Slightly smaller -->
+    <dimen name="button_height">44dp</dimen>
+</resources>

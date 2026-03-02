@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@android:color/white">
+
+    <!-- Hero Image Section -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@android:color/white"
+        android:padding="48dp">
+
+        <!-- Main Care Icon Circle -->
+        <LinearLayout
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:layout_centerInParent="true"
+            android:background="@drawable/circle_background_light"
+            android:gravity="center"
+            android:elevation="8dp"
+            android:layout_marginTop="-20dp">
+
+            <!-- Care/Support Icon -->
+            <ImageView
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:src="@android:drawable/ic_menu_manage"
+                android:tint="#8B7355"
+                android:contentDescription="Senior Care Support" />
+
+        </LinearLayout>
+
+        <!-- Star Icon - Top Right -->
+        <ImageView
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="80dp"
+            android:layout_marginEnd="60dp"
+            android:src="@android:drawable/btn_star_big_on"
+            android:tint="#FF6B6B"
+            android:alpha="0.8"
+            android:contentDescription="Care Excellence" />
+
+        <!-- Support Icon - Bottom Left -->
+        <ImageView
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_alignParentBottom="true"
+            android:layout_alignParentStart="true"
+            android:layout_marginBottom="100dp"
+            android:layout_marginStart="70dp"
+            android:src="@android:drawable/ic_menu_myplaces"
+            android:tint="#4CAF50"
+            android:alpha="0.7"
+            android:contentDescription="Community" />
+
+        <!-- Help Icon - Top Left -->
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentStart="true"
+            android:layout_marginTop="140dp"
+            android:layout_marginStart="50dp"
+            android:src="@android:drawable/ic_menu_help"
+            android:tint="#FFB84D"
+            android:alpha="0.6"
+            android:contentDescription="Support" />
+
+    </RelativeLayout>
+
+    <!-- Content Section -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/white"
+        android:orientation="vertical"
+        android:padding="40dp">
+
+        <!-- App Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Caring for Our\nCommunity"
+            android:textSize="32sp"
+            android:textColor="#2D3748"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-light"
+            android:layout_marginBottom="16dp"
+            android:gravity="center"
+            android:lineSpacingMultiplier="1.1" />
+
+        <!-- Tagline -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Join us in providing the best care and support for our senior community members."
+            android:textSize="16sp"
+            android:textColor="#718096"
+            android:gravity="center"
+            android:layout_marginBottom="48dp"
+            android:lineSpacingMultiplier="1.4" />
+
+        <!-- Auto-navigation after 2 seconds -->
+
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Modern Seniors Logo Icon -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    
+    <!-- Heart Shape (Care) -->
+    <path
+        android:fillColor="@color/primary"
+        android:pathData="M24,42L20.4,38.8C10.8,30.2 4,24.1 4,16.5C4,11.4 8.1,7.5 13,7.5C15.9,7.5 18.7,8.9 20,11.1C21.3,8.9 24.1,7.5 27,7.5C31.9,7.5 36,11.4 36,16.5C36,24.1 29.2,30.2 19.6,38.8L24,42Z" />
+    
+    <!-- People Icon (Community) -->
+    <path
+        android:fillColor="@color/accent"
+        android:pathData="M16,20C18.2,20 20,18.2 20,16C20,13.8 18.2,12 16,12C13.8,12 12,13.8 12,16C12,18.2 13.8,20 16,20ZM32,20C34.2,20 36,18.2 36,16C36,13.8 34.2,12 32,12C29.8,12 28,13.8 28,16C28,18.2 29.8,20 32,20ZM16,22C12.7,22 6,23.7 6,27V30H26V27C26,23.7 19.3,22 16,22ZM32,22C31.2,22 30.2,22.1 29.1,22.3C30.4,23.3 31,24.5 31,27V30H42V27C42,23.7 35.3,22 32,22Z" />
+        
+</vector>

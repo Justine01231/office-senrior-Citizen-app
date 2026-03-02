@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    
+    <!-- Solid background color (will be tinted programmatically) -->
+    <solid android:color="@color/primary" />
+    
+    <!-- Subtle border for definition -->
+    <stroke
+        android:width="2dp"
+        android:color="@android:color/white" />
+    
+    <!-- Ensure perfect circle -->
+    <size
+        android:width="72dp"
+        android:height="72dp" />
+        
+</shape>

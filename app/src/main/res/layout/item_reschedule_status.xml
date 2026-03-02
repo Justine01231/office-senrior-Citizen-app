@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:background="@drawable/bg_rounded_light"
+    android:padding="12dp"
+    android:layout_marginTop="8dp"
+    android:layout_marginBottom="8dp"
+    android:visibility="gone">
+
+    <!-- Status Icon -->
+    <ImageView
+        android:id="@+id/iv_status_icon"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:src="@drawable/ic_schedule"
+        android:tint="@color/warning"
+        android:layout_marginEnd="8dp" />
+
+    <!-- Status Text -->
+    <TextView
+        android:id="@+id/tv_status_text"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Reschedule request pending"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:textColor="@color/warning" />
+
+    <!-- Status Timestamp -->
+    <TextView
+        android:id="@+id/tv_status_timestamp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="2 hours ago"
+        android:textSize="11sp"
+        android:textColor="@color/warning"
+        android:alpha="0.8" />
+
+</LinearLayout>

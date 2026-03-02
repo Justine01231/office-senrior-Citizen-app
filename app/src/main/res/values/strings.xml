@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Office Of Senior</string>
+    
+    <!-- Navigation Drawer -->
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    
+    <!-- Notifications -->
+    <string name="notification_icon">Notification Icon</string>
+</resources>

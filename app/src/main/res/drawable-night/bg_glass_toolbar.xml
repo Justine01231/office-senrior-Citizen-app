@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dark Mode Glass Morphism Toolbar Background -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    
+    <!-- Dark Gradient Background -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="135"
+                android:startColor="#1F1F1F"
+                android:centerColor="#171717"
+                android:endColor="#0F0F0F"
+                android:type="linear" />
+        </shape>
+    </item>
+    
+    <!-- Dark Glass Effect Overlay -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#08FFFFFF" />
+        </shape>
+    </item>
+    
+    <!-- Bottom Border (Dark Mode) -->
+    <item android:gravity="bottom">
+        <shape android:shape="rectangle">
+            <size android:height="1dp" />
+            <solid android:color="#40FFFFFF" />
+        </shape>
+    </item>
+    
+</layer-list>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Extra extra high density screens (xxhdpi) -->
+    
+    <!-- Slightly larger text for very high density -->
+    <dimen name="text_body_lg">17sp</dimen>
+    <dimen name="text_body">15sp</dimen>
+    <dimen name="text_body_sm">14sp</dimen>
+    
+    <!-- More generous spacing for high density -->
+    <dimen name="card_padding">18dp</dimen>
+    <dimen name="spacing_md">18dp</dimen>
+</resources>

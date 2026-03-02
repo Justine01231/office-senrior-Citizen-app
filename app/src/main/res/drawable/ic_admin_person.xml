@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+
+    <!-- Outer circle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.08"
+        android:pathData="M32,2A30,30 0 1,1 2,32A30,30 0 0,1 32,2Z"/>
+
+    <!-- Head -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,18a8,8 0 1,1 0,16a8,8 0 0,1 0,-16z"/>
+
+    <!-- Body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M16,48c0,-8.8 7.2,-14 16,-14s16,5.2 16,14v2H16z"/>
+
+    <!-- Tie -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.85"
+        android:pathData="M32,36l3,5l-3,5l-3,-5z"/>
+</vector>

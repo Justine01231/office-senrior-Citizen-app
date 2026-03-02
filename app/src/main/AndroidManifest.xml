@@ -1,0 +1,337 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+    
+    <!-- Camera hardware feature -->
+    <uses-feature 
+        android:name="android.hardware.camera" 
+        android:required="false" />
+
+    <application
+        android:name=".OfficeOfSeniorsApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.OfficeOfSenior"
+        android:usesCleartextTraffic="true"
+        android:networkSecurityConfig="@xml/network_security_config">
+        <!-- Main Entry Point -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        
+        <!-- Welcome/Logo Screen -->
+        <activity
+            android:name=".WelcomeActivity"
+            android:exported="false"
+            android:theme="@style/Theme.OfficeOfSenior.Splash" />
+            
+        <!-- Original Splash (keep for compatibility) -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="false"
+            android:theme="@style/Theme.OfficeOfSenior.Splash" />
+        
+        <!-- Loading Activity -->
+        <activity
+            android:name=".LoadingActivity"
+            android:exported="false"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar" />
+            
+        <!-- Onboarding Activity -->
+        <activity
+            android:name=".OnboardingActivity"
+            android:exported="false"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar" />
+            
+        <!-- Authentication Activities -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar" />
+            
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false"
+            android:parentActivityName=".OnboardingActivity"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar" />
+        
+        <!-- Dashboard Activities -->
+        <activity
+            android:name=".AdminDashboardActivity"
+            android:exported="false"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar" />
+            
+        <activity
+            android:name=".StaffDashboardActivity"
+            android:exported="false"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar" />
+            
+        <!-- Role-Specific Staff Dashboards - Removed missing activities -->
+            
+        <activity
+            android:name=".SeniorDashboardActivity"
+            android:exported="false"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar" />
+            
+        <!-- MySeniorsActivity removed - not found in project -->
+            
+        <activity
+            android:name=".StaffManagementActivity"
+            android:exported="false"
+            android:parentActivityName=".AdminDashboardActivity"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar" />
+            
+        <activity
+            android:name=".AssignmentManagementActivity"
+            android:exported="false"
+            android:parentActivityName=".AdminDashboardActivity"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar" />
+            
+        <activity
+            android:name=".AssignmentOverviewActivity"
+            android:exported="false"
+            android:parentActivityName=".AdminDashboardActivity"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar" />
+
+        <activity
+            android:name=".BenefitsManagementActivity"
+            android:exported="false"
+            android:parentActivityName=".AdminDashboardActivity"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar" />
+
+        <activity
+            android:name=".FinancialAssistanceActivity"
+            android:exported="false"
+            android:parentActivityName=".AdminDashboardActivity"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar" />
+
+        <activity
+            android:name=".SeniorFinancialAssistanceActivity"
+            android:exported="false"
+            android:parentActivityName=".SeniorDashboardActivity"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar" />
+
+        <activity
+            android:name=".SeniorBenefitsActivity"
+            android:exported="false"
+            android:parentActivityName=".SeniorDashboardActivity"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar" />
+            
+        <activity
+            android:name=".SystemSettingsActivity"
+            android:exported="false"
+            android:parentActivityName=".AdminDashboardActivity"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar" />
+            
+        <activity
+            android:name=".StaffAssignedSeniorsActivity"
+            android:exported="false"
+            android:parentActivityName=".StaffDashboardActivity"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar" />
+            
+        <activity
+            android:name=".AssignSeniorsActivity"
+            android:exported="false"
+            android:parentActivityName=".AdminDashboardActivity"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar" />
+            
+        <activity
+            android:name=".SeniorOverviewActivity"
+            android:exported="false"
+            android:parentActivityName=".AdminDashboardActivity"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar" />
+            
+        <activity
+            android:name=".SeniorDetailsActivity"
+            android:exported="false"
+            android:parentActivityName=".SeniorOverviewActivity"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar" />
+            
+        <activity
+            android:name=".StaffSeniorDetailsActivity"
+            android:exported="false"
+            android:parentActivityName=".StaffAssignedSeniorsActivity"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar" />
+            
+        <activity
+            android:name=".HealthRecordsManagementActivity"
+            android:exported="false"
+            android:parentActivityName=".StaffDashboardActivity"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar" />
+            
+        <activity
+            android:name=".AddHealthRecordActivity"
+            android:exported="false"
+            android:parentActivityName=".StaffDashboardActivity"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar" />
+            
+        <activity
+            android:name=".EditSeniorActivity"
+            android:exported="false"
+            android:parentActivityName=".SeniorDetailsActivity"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar" />
+            
+        <activity
+            android:name=".ProfileActivity"
+            android:exported="false"
+            android:parentActivityName=".SeniorDashboardActivity"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar" />
+            
+        <activity
+            android:name=".CompleteProfileActivity"
+            android:exported="false"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar" />
+            
+            
+        <activity
+            android:name=".AddStaffActivity"
+            android:exported="false"
+            android:parentActivityName=".StaffManagementActivity"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar" />
+            
+        <!-- Health Records Activities -->
+        <activity
+            android:name=".HealthRecordsActivity"
+            android:exported="false"
+            android:parentActivityName=".SeniorDashboardActivity"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar" />
+            
+        <activity
+            android:name=".AddEditHealthRecordActivity"
+            android:exported="false"
+            android:parentActivityName=".HealthRecordsActivity"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar" />
+            
+        <!-- Pending Tasks Activity -->
+        <activity
+            android:name=".PendingTasksActivity"
+            android:exported="false"
+            android:parentActivityName=".StaffDashboardActivity"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar" />
+            
+        <!-- Appointments Activity -->
+        <activity
+            android:name=".activities.AppointmentsActivity"
+            android:exported="false"
+            android:parentActivityName=".StaffDashboardActivity"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar" />
+            
+        <!-- Add Appointment Activity -->
+        <activity
+            android:name=".activities.AddAppointmentActivity"
+            android:exported="false"
+            android:parentActivityName=".activities.AppointmentsActivity"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar" />
+            
+        <!-- Reports Activity -->
+        <activity
+            android:name=".activities.ReportsActivity"
+            android:exported="false"
+            android:parentActivityName=".StaffDashboardActivity"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar" />
+            
+        <activity
+            android:name=".BenefitDetailsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar" />
+
+        <activity
+            android:name=".AddBenefitApplicationActivity"
+            android:exported="false"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar" />
+
+        <activity
+            android:name=".ApplicationDetailsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar" />
+            
+        <!-- Add/Edit Benefit Activity -->
+        <activity
+            android:name=".AddEditBenefitActivity"
+            android:exported="false"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar" />
+            
+        <!-- Document Management Activity -->
+        <activity
+            android:name=".DocumentManagementActivity"
+            android:exported="false"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar" />
+        
+        <!-- FileProvider for camera photos -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="com.gov.officeseniors.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+        
+        <!-- Senior Appointments Activity -->
+        <activity
+            android:name=".SeniorAppointmentsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar"
+            android:parentActivityName=".SeniorDashboardActivity" />
+        
+        <!-- Community Programs Activity -->
+        <activity
+            android:name=".SeniorProgramsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar"
+            android:parentActivityName=".SeniorDashboardActivity" />
+        
+        <!-- Program Applications Management Activity -->
+        <activity
+            android:name=".ProgramApplicationsActivity"
+            android:exported="false"
+            android:label="Program Applications"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar"
+            android:parentActivityName=".AdminDashboardActivity" />
+        
+        <!-- Reschedule Requests Activity -->
+        <activity android:name=".RescheduleRequestsActivity"
+            android:exported="false"
+            android:label="Reschedule Requests"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar"
+            android:parentActivityName=".StaffDashboardActivity">
+            <meta-data
+                android:name="android.support.PARENT_ACTIVITY"
+                android:value=".StaffDashboardActivity" />
+        </activity>
+        
+                <!-- Notifications Activity -->
+        <activity
+            android:name=".NotificationsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar"
+            android:parentActivityName=".SeniorDashboardActivity" />
+
+        <!-- My Staff Activity -->
+        <activity
+            android:name=".MyStaffActivity"
+            android:exported="false"
+            android:theme="@style/Theme.OfficeOfSenior.NoActionBar"
+            android:parentActivityName=".SeniorDashboardActivity" />
+
+        <!-- Essential activities for simple 2-dashboard system -->
+    </application>
+
+</manifest>

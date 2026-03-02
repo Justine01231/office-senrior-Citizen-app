@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Large screens (480dp+ width) - Tablets and large phones -->
+    
+    <!-- Typography - Larger text for big screens -->
+    <dimen name="text_display">36sp</dimen>
+    <dimen name="text_h1">28sp</dimen>
+    <dimen name="text_h2">24sp</dimen>
+    <dimen name="text_h3">20sp</dimen>
+    <dimen name="text_body_lg">18sp</dimen>
+    <dimen name="text_body">16sp</dimen>
+    <dimen name="text_body_sm">14sp</dimen>
+    <dimen name="text_caption">13sp</dimen>
+    
+    <!-- Spacing - More generous spacing for large screens -->
+    <dimen name="spacing_md">20dp</dimen>
+    <dimen name="spacing_lg">32dp</dimen>
+    <dimen name="spacing_xl">40dp</dimen>
+    <dimen name="spacing_2xl">56dp</dimen>
+    
+    <!-- Card padding - Larger for spacious layout -->
+    <dimen name="card_padding">20dp</dimen>
+    <dimen name="card_margin_horizontal">20dp</dimen>
+    
+    <!-- Button height - Larger for easier touch -->
+    <dimen name="button_height">52dp</dimen>
+</resources>
